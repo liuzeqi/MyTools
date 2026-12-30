@@ -6,11 +6,11 @@
 
 | 工具 | 用途 | 使用方式 |
 | --- | --- | --- |
-| [JSON Desk](json-desk/JSON-Desk.html) | JSON 格式化、宽松解析与多标签对比 | 下载 HTML 文件，用浏览器打开 |
+| [JSON Desk](https://liuzeqi.github.io/MyTools/json-desk/) | JSON 格式化、宽松解析与多标签对比 | 在线使用或下载 HTML 文件 |
 
 ## JSON Desk
 
-在 GitHub 上打开上方文件链接，点击 **Download raw file** 下载。双击下载好的 HTML 文件即可离线使用，无需安装依赖。
+打开 [JSON Desk 源文件](json-desk/index.html)，点击 **Download raw file** 下载。双击下载好的 HTML 文件即可离线使用，无需安装依赖。
 
 - 粘贴原文后点击「格式化」。宽松解析会尝试补齐引号，并把缺失的字段值补为空字符串，请核对修复结果。
 - 用「批量粘贴」或「导入文件」打开多份数据，在「对比」中选择另一个标签。对象按字段名匹配，数组按下标比较。
